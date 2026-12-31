@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — KerzinhoDev</title>
+  <meta name="description" content="Privacy Policy for KerzinhoDev mobile applications on Google Play and the Apple App Store." />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("kerzinhodev-theme");
+        var prefersLight = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches;
+        document.documentElement.setAttribute("data-theme", saved || (prefersLight ? "light" : "dark"));
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0F172A;
+      --header-bg: rgba(15, 23, 42, 0.88);
+      --surface: #162038;
+      --surface-alt: #1E293B;
+      --blue: #5CA9E6;
+      --pink: #F7B5CD;
+      --logo-blue: #5CA9E6;
+      --logo-pink: #F7B5CD;
+      --policy-heading: #F7B5CD;
+      --text: #F8FAFC;
+      --body: #CBD5E1;
+      --muted: #94A3B8;
+      --border: rgba(92, 169, 230, 0.2);
+      --divider: rgba(148, 163, 184, 0.12);
+      --card-hover-border: rgba(92, 169, 230, 0.42);
+      --glow-left: rgba(92, 169, 230, 0.12);
+      --glow-right: rgba(247, 181, 205, 0.10);
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root:not([data-theme="dark"]) {
+        color-scheme: light;
+        --bg: #FFFFFF;
+        --header-bg: rgba(255, 255, 255, 0.88);
+        --surface: #F8FAFC;
+        --surface-alt: #F1F5F9;
+        --blue: #2B84CC;
+        --pink: #D8648F;
+        --logo-blue: #3B93DC;
+        --logo-pink: #E87CA4;
+        --policy-heading: #C24E79;
+        --text: #0F172A;
+        --body: #334155;
+        --muted: #64748B;
+        --border: rgba(15, 23, 42, 0.10);
+        --divider: rgba(15, 23, 42, 0.08);
+        --card-hover-border: rgba(92, 169, 230, 0.40);
+        --glow-left: rgba(92, 169, 230, 0.12);
+        --glow-right: rgba(247, 181, 205, 0.16);
+      }
+    }
+
+    :root[data-theme="light"] {
+      color-scheme: light;
+      --bg: #FFFFFF;
+      --header-bg: rgba(255, 255, 255, 0.88);
+      --surface: #F8FAFC;
+      --surface-alt: #F1F5F9;
+      --blue: #2B84CC;
+      --pink: #D8648F;
+      --logo-blue: #3B93DC;
+      --logo-pink: #E87CA4;
+      --policy-heading: #C24E79;
+      --text: #0F172A;
+      --body: #334155;
+      --muted: #64748B;
+      --border: rgba(15, 23, 42, 0.10);
+      --divider: rgba(15, 23, 42, 0.08);
+      --card-hover-border: rgba(92, 169, 230, 0.40);
+      --glow-left: rgba(92, 169, 230, 0.12);
+      --glow-right: rgba(247, 181, 205, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 12% 10%, var(--glow-left), transparent 35%),
+        radial-gradient(circle at 88% 10%, var(--glow-right), transparent 35%);
+      color: var(--text);
+      line-height: 1.65;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    a {
+      color: var(--blue);
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: var(--pink);
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(12px);
+      background: var(--header-bg);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 0;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      font-size: 1.35rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-blue { color: var(--blue); }
+    .brand-pink { color: var(--pink); }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    nav a {
+      color: var(--muted);
+    }
+
+    nav a:hover {
+      color: var(--text);
+    }
+
+    .theme-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .theme-toggle:hover {
+      background: var(--surface-alt);
+      border-color: var(--card-hover-border);
+      transform: translateY(-1px);
+    }
+
+    .icon-sun { display: block; }
+    .icon-moon { display: none; }
+
+    :root[data-theme="light"] .icon-sun { display: none; }
+    :root[data-theme="light"] .icon-moon { display: block; }
+
+    @media (prefers-color-scheme: light) {
+      :root:not([data-theme="dark"]) .icon-sun { display: none; }
+      :root:not([data-theme="dark"]) .icon-moon { display: block; }
+    }
+
+    main {
+      padding: 48px 0 64px;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      margin-bottom: 28px;
+    }
+
+    .card-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+    }
+
+    .policy h3 {
+      color: var(--policy-heading);
+      font-size: 1.12rem;
+      margin-top: 24px;
+      margin-bottom: 8px;
+    }
+
+    .policy h3:first-of-type {
+      margin-top: 12px;
+    }
+
+    .policy p,
+    .policy li {
+      color: var(--body);
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+    }
+
+    .policy ul {
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 36px 0 48px;
+      border-top: 1px solid var(--divider);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-bar">
+      <a href="/" class="brand" aria-label="KerzinhoDev Home">
+        <svg width="42" height="28" viewBox="0 0 64 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M22 8L6 21L22 34" stroke="var(--logo-pink)" stroke-width="4.5" stroke-linecap="square"/>
+          <path d="M25 11L12 21L25 31" stroke="var(--logo-blue)" stroke-width="4" stroke-linecap="square"/>
+          <path d="M42 8L58 21L42 34" stroke="var(--logo-pink)" stroke-width="4.5" stroke-linecap="square"/>
+          <path d="M39 11L52 21L39 31" stroke="var(--logo-blue)" stroke-width="4" stroke-linecap="square"/>
+          <line x1="36" y1="4" x2="25" y2="38" stroke="var(--logo-pink)" stroke-width="4"/>
+          <line x1="39" y1="4" x2="28" y2="38" stroke="var(--logo-blue)" stroke-width="4"/>
+        </svg>
+        <span><span class="brand-blue">Kerzinho</span><span class="brand-pink">Dev</span></span>
+      </a>
+      <nav>
+        <a href="/#apps">Apps</a>
+        <a href="/#support">Support</a>
+        <a href="/privacy">Privacy Policy</a>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle light and dark theme" title="Toggle light and dark theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <line x1="12" y1="2" x2="12" y2="4"></line>
+            <line x1="12" y1="20" x2="12" y2="22"></line>
+            <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+            <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+            <line x1="2" y1="12" x2="4" y2="12"></line>
+            <line x1="20" y1="12" x2="22" y2="12"></line>
+            <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+            <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title">Privacy Policy</h1>
+    <p class="section-sub">Effective Date: December 30, 2026 &bull; Applies to all mobile apps published by KerzinhoDev</p>
+
+    <div class="card-box policy">
+      <p>
+        <strong>KerzinhoDev</strong> ("we," "our," or "us") develops and operates mobile applications for Android and iOS, including our Movie &amp; TV Show Tracker, Runner's Companion, Parenting Helper, Focused To-Do List, Document Pseudonymizer, and future apps (collectively, the "Apps"). This Privacy Policy explains how information is handled when you use our Apps and this website.
+      </p>
+
+      <h3>1. Information You Create or Process in Our Apps</h3>
+      <ul>
+        <li><strong>User Content &amp; Local Storage:</strong> Watchlists, to-do items, parenting notes, and workout logs you enter are primarily stored locally on your device (or synced via your platform's personal cloud backup, such as Apple iCloud or Google Drive backup, if enabled in the App or your device settings).</li>
+        <li><strong>Document Pseudonymization:</strong> Files and text processed inside our Document Pseudonymizer app are handled solely to perform your requested redaction/pseudonymization workflow. We do not sell or inspect the contents of your private documents.</li>
+        <li><strong>Location, Motion &amp; Fitness Data (Runner App):</strong> If you use our running app and grant optional Location or Motion/Fitness permissions, that data is used strictly to calculate distance, pace, and workout history. You may revoke these permissions at any time in your iOS or Android device settings.</li>
+      </ul>
+
+      <h3>2. Advertising &amp; Device Identifiers</h3>
+      <p>
+        Some free versions of our Apps may display advertisements served by third-party ad partners (such as Google AdMob). With your consent where required by law or platform policy (including Apple's App Tracking Transparency framework on iOS and consent prompts in the EEA/UK), advertising SDKs may collect:
+      </p>
+      <ul>
+        <li>Device advertising identifiers (such as Google Advertising ID on Android or IDFA on iOS)</li>
+        <li>Coarse IP-based location, device model, OS version, and ad interaction metrics (impressions and clicks) for ad delivery, frequency capping, and fraud prevention</li>
+      </ul>
+      <p>
+        You can reset or limit ad tracking anytime in your device's Privacy/Ads settings. Learn more about how Google uses data from partner apps at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google's Privacy &amp; Terms</a>.
+      </p>
+
+      <h3>3. In-App Purchases &amp; Subscriptions</h3>
+      <p>
+        Our Apps may offer optional In-App Purchases (IAP) or subscriptions (for example, to unlock pro features or remove ads). All financial transactions are processed directly by <strong>Apple App Store (StoreKit)</strong> or <strong>Google Play Billing</strong>. KerzinhoDev never receives or stores your credit card number, bank account, or billing address. If we use an entitlement management service (such as RevenueCat), it receives only anonymized purchase receipts and transaction status to validate your active unlocks across devices.
+      </p>
+
+      <h3>4. Diagnostics &amp; Crash Reporting</h3>
+      <p>
+        To keep our Apps stable during testing and production, we may collect anonymized crash logs and basic performance diagnostics (such as device type, OS version, and stack traces at the moment of an error).
+      </p>
+
+      <h3>5. Data Retention, Security &amp; Deletion</h3>
+      <p>
+        Data stored locally on your device remains under your control and can be erased at any time by clearing the App's data or uninstalling the App. If an App offers optional account or cloud features and you wish to request data deletion or access, email us at <a href="mailto:kerzinhodev@gmail.com">kerzinhodev@gmail.com</a> and we will respond promptly.
+      </p>
+
+      <h3>6. Your Regional Privacy Rights (GDPR / UK / CCPA)</h3>
+      <p>
+        Depending on where you live, you may have the right to request access to, correction of, or deletion of personal data, or to opt out of personalized advertising. We do not sell personal information in the traditional sense; where ad SDKs constitute "sharing" for cross-context behavioral advertising, you can opt out via in-app consent settings or your OS privacy controls.
+      </p>
+
+      <h3>7. Children's Privacy</h3>
+      <p>
+        Our Apps (including our Parenting utility, which is intended for adult parents and caregivers) are not directed at children under the age of 13 (or the minimum digital consent age in your jurisdiction), and we do not knowingly collect personal information from children.
+      </p>
+
+      <h3>8. Updates &amp; Contact</h3>
+      <p>
+        We may update this Privacy Policy as we launch new features or apps; any revisions will be posted at this URL with an updated effective date. Questions can be sent to <a href="mailto:kerzinhodev@gmail.com">kerzinhodev@gmail.com</a>.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2026 KerzinhoDev. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var btn = document.getElementById("theme-toggle");
+      var mq = window.matchMedia ? window.matchMedia("(prefers-color-scheme: light)") : null;
+
+      function currentTheme() {
+        return root.getAttribute("data-theme") || (mq && mq.matches ? "light" : "dark");
+      }
+
+      if (btn) {
+        btn.addEventListener("click", function () {
+          var next = currentTheme() === "light" ? "dark" : "light";
+          root.setAttribute("data-theme", next);
+          try {
+            localStorage.setItem("kerzinhodev-theme", next);
+          } catch (e) {}
+        });
+      }
+
+      if (mq && mq.addEventListener) {
+        mq.addEventListener("change", function (e) {
+          try {
+            if (!localStorage.getItem("kerzinhodev-theme")) {
+              root.setAttribute("data-theme", e.matches ? "light" : "dark");
+            }
+          } catch (err) {}
+        });
+      }
+    })();
+  </script>
+
+</body>
+</html>

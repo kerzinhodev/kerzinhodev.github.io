@@ -1,0 +1,21 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #0F172A; stroke: none; }
+    .pink { stroke: #F7B5CD; }
+    .blue { stroke: #5CA9E6; }
+    @media (prefers-color-scheme: light) {
+      .bg { fill: #FFFFFF; stroke: #CBD5E1; stroke-width: 2; }
+      .pink { stroke: #E87CA4; }
+      .blue { stroke: #3B93DC; }
+    }
+  </style>
+  <rect class="bg" x="1" y="1" width="62" height="62" rx="14"/>
+  <g transform="translate(0, 11)">
+    <path class="pink" d="M22 8L6 21L22 34" stroke-width="4.5" stroke-linecap="square"/>
+    <path class="blue" d="M25 11L12 21L25 31" stroke-width="4" stroke-linecap="square"/>
+    <path class="pink" d="M42 8L58 21L42 34" stroke-width="4.5" stroke-linecap="square"/>
+    <path class="blue" d="M39 11L52 21L39 31" stroke-width="4" stroke-linecap="square"/>
+    <line class="pink" x1="36" y1="4" x2="25" y2="38" stroke-width="4"/>
+    <line class="blue" x1="39" y1="4" x2="28" y2="38" stroke-width="4"/>
+  </g>
+</svg>
